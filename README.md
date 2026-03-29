@@ -1,6 +1,6 @@
 # USACO Bronze 2024 February - Problem 2: Milk Exchange
 
-This repository contains a JavaScript solution for the USACO problem **Milk Exchange**.
+This repository contains a Python solution for the USACO problem **Milk Exchange**.
 
 Problem link: https://usaco.org/index.php?page=viewproblem2&cpid=1396
 
@@ -254,20 +254,20 @@ This is fast enough for the constraints.
 
 ---
 
-## JavaScript solution
+## Python solution
 
-The repository includes `solution.js`, which contains the implementation with very detailed comments.
+The repository includes `solution.py`, which contains a runnable implementation.
 
 ---
 
 ## How to run
 
-Make sure you have Node.js installed.
+Make sure you have Python 3 installed.
 
 Then run:
 
 ```bash
-node solution.js < input.txt
+python3 solution.py < input.txt
 ```
 
 ---
@@ -297,7 +297,7 @@ RRRLRRLLR
 Put these files into one folder:
 
 - `README.md`
-- `solution.js`
+- `solution.py`
 
 ### 2. Initialize Git
 
@@ -308,13 +308,13 @@ git init
 ### 3. Add the files
 
 ```bash
-git add README.md solution.js
+git add README.md solution.py
 ```
 
 ### 4. Commit them
 
 ```bash
-git commit -m "Add USACO Milk Exchange JavaScript solution"
+git commit -m "Add USACO Milk Exchange Python solution"
 ```
 
 ### 5. Create a new repository on GitHub
@@ -345,4 +345,4 @@ git push -u origin main
 ## Files in this repository
 
 - `README.md` — explanation of the solution
-- `solution.js` — runnable Node.js implementation with very detailed comments
+- `solution.py` — runnable Python implementation
